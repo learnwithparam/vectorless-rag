@@ -1,0 +1,10 @@
+services:
+  app:
+    build: .
+    container_name: vectorless-rag
+    volumes:
+      - .:/app
+      - /app/.venv
+    env_file:
+      - .env
+    restart: "no"

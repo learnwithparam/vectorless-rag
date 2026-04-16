@@ -1,0 +1,15 @@
+[project]
+name = "vectorless-rag"
+version = "0.1.0"
+description = "Vectorless RAG with Hierarchical Document Trees - Workshop by learnwithparam.com"
+authors = [{ name = "Param Harrison", email = "param@learnwithparam.com" }]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "openai>=1.40.0",
+    "langgraph>=0.2.0",
+    "pydantic>=2.6.0",
+    "PyMuPDF>=1.24.0",
+    "pymupdf4llm>=0.0.17",
+    "python-dotenv>=1.0.0",
+]
